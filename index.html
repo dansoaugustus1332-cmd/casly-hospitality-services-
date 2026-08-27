@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Casly Hospitality Services</title>
+
+<meta name="description" content="Casly Hospitality Services - Ghanaian local cuisine, bulk catering and event catering.">
+
+<style>
+
+:root{
+--green:#075b3c;
+--green2:#0b7650;
+--gold:#d6a62a;
+--cream:#fffaf0;
+--dark:#16352a;
+}
+
+*{
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:var(--cream);
+color:var(--dark);
+line-height:1.55;
+}
+
+header{
+position:sticky;
+top:0;
+z-index:10;
+background:var(--green);
+color:white;
+padding:18px 6%;
+box-shadow:0 3px 15px #0003;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:1.25rem;
+font-weight:900;
+}
+
+.logo span{
+color:#ffd76a;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:700;
+}
+
+.hero{
+padding:75px 6%;
+display:grid;
+grid-template-columns:1.2fr .8fr;
+gap:35px;
+align-items:center;
+background:linear-gradient(135deg,#fffaf0,#f5e4bb);
+}
+
+.badge{
+display:inline-block;
+background:#f1d27c;
+padding:8px 14px;
+border-radius:30px;
+font-weight:800;
+}
+
+h1{
+font-size:clamp(2.4rem,6vw,4.8rem);
+line-height:1.02;
+margin:18px 0;
+color:var(--green);
+}
+
+.hero p{
+font-size:1.1rem;
+max-width:680px;
+}
+
+.btn{
+display:inline-block;
+border:0;
+border-radius:9px;
+background:var(--gold);
+color:#182a21;
+padding:13px 20px;
+font-weight:900;
+text-decoration:none;
+cursor:pointer;
+}
+
+.btn.alt{
+background:white;
+color:var(--green);
+margin-left:8px;
+}
+
+.hero-card{
+background:white;
+border-radius:22px;
+padding:30px;
+box-shadow:0 15px 45px #0002;
+border:1px solid #eadbb9;
+}
+
+.hero-card .big{
+font-size:2.5rem;
+font-weight:900;
+color:var(--green);
+}
+
+section{
+padding:65px 6%;
+}
+
+.title{
+text-align:center;
+margin-bottom:32px;
+}
+
+.title h2{
+font-size:2.25rem;
+margin:0;
+color:var(--green);
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px;
+}
+
+.food{
+background:white;
+border:1px solid #eadfca;
+border-radius:16px;
+padding:21px;
+box-shadow:0 5px 18px #0000000b;
+}
+
+.food h3{
+margin:0;
+color:var(--green);
+}
+
+.food p{
+font-size:.92rem;
+}
+
+.qty{
+width:100%;
+padding:10px;
+border:1px solid #cfc8b8;
+border-radius:7px;
+margin-top:5px;
+}
+
+.notice{
+margin-top:25px;
+background:var(--green);
+color:white;
+padding:17px;
+border-radius:12px;
+text-align:center;
+font-weight:700;
+}
+
+.events{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+}
+
+.event{
+background:#f4e4bd;
+padding:23px;
+border-radius:15px;
+text-align:center;
+font-weight:900;
+}
+
+.order-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+}
+
+.panel{
+background:white;
+border:1px solid #eadfca;
+border-radius:18px;
+padding:27px;
+box-shadow:0 7px 25px #0000000b;
+}
+
+label{
+font-weight:700;
+display:block;
+margin-bottom:13px;
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+border:1px solid #cfc8b8;
+border-radius:8px;
+margin-top:6px;
+font:inherit;
+}
+
+textarea{
+min-height:105px;
+}
+
+.check{
+display:flex;
+gap:10px;
+align-items:center;
+}
+
+.check input{
+width:auto;
+margin:0;
+}
+
+.summary{
+background:#f8f0de;
+padding:16px;
+border-radius:10px;
+white-space:pre-wrap;
+min-height:100px;
+}
+
+footer{
+background:#062e22;
+color:white;
+text-align:center;
+padding:35px 6%;
+}
+
+footer a{
+color:#ffd76a;
+}
+
+@media(max-width:850px){
+
+.hero,
+.order-grid{
+grid-template-columns:1fr;
+}
+
+.menu{
+grid-template-columns:repeat(2,1fr);
+}
+
+.events{
+grid-template-columns:repeat(2,1fr);
+}
+
+nav a{
+display:none;
+}
+
+}
+
+@media(max-width:520px){
+
+.menu,
+.events{
+grid-template-columns:1fr;
+}
+
+.hero{
+padding-top:50px;
+}
+
+.btn.alt{
+margin:10px 0 0;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+Casly <span>Hospitality Services</span>
+</div>
+
+<div>
+<a href="#menu">Menu</a>
+<a href="#events">Events</a>
+<a href="#order">Order</a>
+</div>
+
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<div>
+
+<span class="badge">
+Authentic Ghanaian Cuisine • Bulk Catering
+</span>
+
+<h1>
+Great food for every gathering.
+</h1>
+
+<p>
+Order delicious Ghanaian local cuisine in bulk for weddings,
+engagements, funerals, parties, church programmes and all other gatherings.
+</p>
+
+<p>
+<strong>
+Minimum order: 20 portions/pieces per selected food item.
+</strong>
+</p>
+
+<a class="btn" href="#order">
+Place an Order
+</a>
+
+<a class="btn alt" href="tel:+233543219792">
+Call Us
+</a>
+
+</div>
+
+
+<div class="hero-card">
+
+<p>
+Want our team at your event?
+</p>
+
+<div class="big">
+Cook & Serve
+</div>
+
+<p>
+Select the on-site catering option when placing your order
+and provide your destination and event details.
+</p>
+
+</div>
+
+</section>
+
+
+<section id="menu">
+
+<div class="title">
+
+<h2>
+Our Ghanaian Menu
+</h2>
+
+<p>
+Tap/select the quantity you need.
+Every selected numeric item must be at least 20.
+</p>
+
+</div>
+
+
+<div class="menu">
+
+
+<div class="food">
+
+<h3>
+Jollof Rice
+</h3>
+
+<p>
+Ghanaian-style jollof prepared for large gatherings.
+</p>
+
+<label>
+Quantity
+
+<input
+class="qty"
+type="number"
+min="0"
+value="0"
+data-item="Jollof Rice"
+>
+
+</label>
+
+</div>
+
+
+<div class="food">
+
+<h3>
+Plain Rice
+</h3>
+
+<p>
+Fluffy plain rice for your favourite soups and sauces.
+</p>
+
+<label>
+Quantity
+
+<input
+class="qty"
+type="number"
+min="0"
+value="0"
+data-item="Plain Rice"
+>
+
+</label>
+
+</div>
+
+
+<div class="food">
+
+<h3>
+Fufu
+</h3>
+
+<p>
+Traditional Ghanaian fufu for your celebration.
+</p>
+
+<label>
+Quantity
+
+<input
+class="qty"
+type="number"
+min="0"
+value="0"
+data-item="Fufu"
+>
+
+</label>
+
+</div>
+
+
+<div class="food">
+
+<h3>
+Groundnut Soup
+</h3>
+
+<p>
+Rich and flavourful Ghanaian groundnut soup.
+</p>
+
+<label>
+Quantity
+
+<input
+class="qty"
+type="number"
+min="0"
+value="0"
+data-item="Groundnut Soup"
+>
+
+</label>
+
+</div>
+
+
+<div class="food">
+
+<h3>
+Light Soup
+</h3>
+
+<p>
+Delicious Ghanaian light soup, perfect with fufu.
+</p>
+
+<label>
+Quantity
+
+<input
+class="qty"
+type="number"
+min="0"
+value="0"
+data-item="Light Soup"
+>
+
+</label>
+
+</div>
+
+
+<div class="food">
+
+<h3>
+Palm Nut Soup
+</h3>
+
+<p>
+Traditional palm nut soup for your gathering.
+</p>
+
+<label>
+Quantity
+
+<input
+class="qty"
+type="number"
+min="0"
+value="0"
+data-item="Palm Nut Soup"
+>
+
+</label>
+
+</div>
+
+
+<div class="food">
+
+<h3>
+Other Local Cuisine
+</h3>
+
+<p>
+Waakye, banku, kenkey, yam, plantain and more.
+</p>
+
+<label>
+Quantity
+
+<input
+class="qty"
+type="number"
+min="0"
+value="0"
+data-item="Other Ghanaian Local Cuisine"
+>
+
+</label>
+
+</div>
+
+
+<div class="food">
+
+<h3>
+Custom Menu
+</h3>
+
+<p>
+Tell us any other Ghanaian dishes you need.
+</p>
+
+<label>
+Details
+
+<input
+class="qty"
+type="text"
+data-item="Custom Menu"
+placeholder="e.g. Waakye & kelewele"
+>
+
+</label>
+
+</div>
+
+</div>
+
+
+<div class="notice">
+
+For each selected food item, the minimum order is
+20 portions/pieces. Contact us for very large orders
+and custom quotations.
+
+</div>
+
+</section>
+
+
+<section id="events">
+
+<div class="title">
+
+<h2>
+Perfect for Every Occasion
+</h2>
+
+<p>
+We cater for gatherings of all sizes.
+</p>
+
+</div>
+
+
+<div class="events">
+
+<div class="event">
+💍 Weddings
+</div>
+
+<div class="event">
+💒 Engagements
+</div>
+
+<div class="event">
+🕊️ Funerals
+</div>
+
+<div class="event">
+🎉 Parties & Gatherings
+</div>
+
+</div>
+
+</section>
+
+
+<section id="order">
+
+<div class="title">
+
+<h2>
+Place Your Order
+</h2>
+
+<p>
+Enter your details, select your food and send your order to Casly.
+</p>
+
+</div>
+
+
+<div class="order-grid">
+
+
+<div class="panel">
+
+<form id="orderForm">
+
+
+<label>
+
+Name
+
+<input
+id="name"
+required
+placeholder="Your full name"
+>
+
+</label>
+
+
+<label>
+
+Contact
+
+<input
+id="contact"
+required
+placeholder="Phone number"
+>
+
+</label>
+
+
+<label>
+
+Destination
+
+<input
+id="destination"
+required
+placeholder="Event location / delivery destination"
+>
+
+</label>
+
+
+<label>
+
+Event Type
+
+<select id="event">
+
+<option>Wedding</option>
+
+<option>Engagement</option>
+
+<option>Funeral</option>
+
+<option>Birthday / Party</option>
+
+<option>Church / Corporate Gathering</option>
+
+<option>Other</option>
+
+</select>
+
+</label>
+
+
+<label>
+
+Event Date
+
+<input
+id="date"
+type="date"
+>
+
+</label>
+
+
+<label class="check">
+
+<input
+id="onsite"
+type="checkbox"
+>
+
+I need the caterers to cook and serve on-site.
+
+</label>
+
+
+<label>
+
+Extra Notes
+
+<textarea
+id="notes"
+placeholder="Special requests, serving time, preferred protein, etc."
+></textarea>
+
+</label>
+
+
+<button
+class="btn"
+type="submit"
+>
+
+Send Order by Email
+
+</button>
+
+
+<a
+class="btn alt"
+id="wa"
+href="#"
+target="_blank"
+>
+
+Send via WhatsApp
+
+</a>
+
+
+</form>
+
+</div>
+
+
+<div class="panel">
+
+<h3>
+Your Order Summary
+</h3>
+
+<div
+id="summary"
+class="summary"
+>
+
+No food selected yet.
+
+</div>
+
+
+<h3>
+Contact Casly
+</h3>
+
+<p>
+📧
+<a href="mailto:dansoaugustus1332@gmail.com">
+dansoaugustus1332@gmail.com
+</a>
+</p>
+
+<p>
+📞
+<a href="tel:+233543219792">
+054 321 8792
+</a>
+</p>
+
+<p>
+After receiving your order, Casly can confirm
+availability, pricing and delivery/catering arrangements.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<strong>
+Casly Hospitality Services
+</strong>
+
+<br>
+
+Authentic Ghanaian food • Bulk orders • Event catering
+
+<br><br>
+
+<a href="mailto:dansoaugustus1332@gmail.com">
+dansoaugustus1332@gmail.com
+</a>
+
+·
+
+<a href="tel:+233543219792">
+054 321 8792
+</a>
+
+</footer>
+
+
+<script>
+
+const fields=[
+...document.querySelectorAll('.qty')
+];
+
+const summary=
+document.getElementById('summary');
+
+
+function selected(){
+
+return fields
+.map(f=>({
+
+item:f.dataset.item,
+value:f.value.trim()
+
+}))
+
+.filter(x=>
+x.value &&
+x.value!=='0'
+);
+
+}
+
+
+function valid(){
+
+const items=selected();
+
+if(!items.length){
+
+alert(
+'Please select at least one food item.'
+);
+
+return false;
+
+}
+
+
+const bad=items.find(x=>
+/^[0-9]+$/.test(x.value) &&
+Number(x.value)<20
+);
+
+
+if(bad){
+
+alert(
+bad.item+
+' must be at least 20 portions/pieces.'
+);
+
+return false;
+
+}
+
+return true;
+
+}
+
+
+function orderText(){
+
+const items=selected();
+
+return `CASLY HOSPITALITY SERVICES - BULK FOOD ORDER
+
+Name: ${document.getElementById('name').value}
+
+Contact: ${document.getElementById('contact').value}
+
+Destination: ${document.getElementById('destination').value}
+
+Event Type: ${document.getElementById('event').value}
+
+Event Date: ${document.getElementById('date').value || 'Not specified'}
+
+Cook & Serve On-site: ${document.getElementById('onsite').checked?'YES':'NO'}
+
+ORDER:
+
+${items.map(x=>'- '+x.item+': '+x.value).join('\n')}
+
+Extra Notes:
+
+${document.getElementById('notes').value}`;
+
+}
+
+
+function update(){
+
+const items=selected();
+
+summary.textContent=
+
+items.length
+
+?items.map(x=>
+x.item+': '+x.value
+).join('\n')
+
+:'No food selected yet.';
+
+}
+
+
+fields.forEach(f=>
+f.addEventListener('input',update)
+);
+
+
+document
+.getElementById('orderForm')
+.addEventListener('submit',e=>{
+
+e.preventDefault();
+
+if(!valid()) return;
+
+const subject=
+'New Casly Bulk Food Order - '+
+document.getElementById('name').value;
+
+location.href=
+'mailto:dansoaugustus1332@gmail.com?subject='+
+encodeURIComponent(subject)+
+'&body='+
+encodeURIComponent(orderText());
+
+});
+
+
+document
+.getElementById('wa')
+.addEventListener('click',e=>{
+
+if(!valid()){
+
+e.preventDefault();
+
+return;
+
+}
+
+e.currentTarget.href=
+'https://wa.me/233543219792?text='+
+encodeURIComponent(orderText());
+
+});
+
+</script>
+
+</body>
+</html>
